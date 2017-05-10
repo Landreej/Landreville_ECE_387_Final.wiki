@@ -36,3 +36,5 @@ These pins allow the two Arduinos to communicate without using Serial communicat
 Information about the current song playing and volume are displayed on a 32x32 LED Matrix. Although the amount of information displayed is limited, it provides the same amount of information as other small mp3 players or radios, if not more.
 
 ![Schematic](https://github.com/Landreej/Landreville_ECE_387_Final/blob/master/Schematic.PNG)
+
+The schematic does not include the pinouts for the LED Matrix, but those can be found by following the link previously stated.
