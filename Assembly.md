@@ -34,3 +34,5 @@ Additionally, the Arduino Mega is connected to the Arduino Uno using the followi
 These pins allow the two Arduinos to communicate without using Serial communication, as the Uno is already using a different form of serial communication with the Adafruit Music Maker Shield. My original intent was to use less pins and a binary setup, where all pins low does nothing, pin0 high plays song 1, pins 0 and 1 high plays song 3, etc., but this caused issues with a few of the functions. Changing from binary to direct-line shortened the code immensely, and made it easier to understand. The most important part of this is knowing that Analog pins can be used as standard digital GPIO pins when addressed correctly. However, this direct-line communication limits the Arduino’s functions due to lack of pins, but it was enough for this project. 
 
 Information about the current song playing and volume are displayed on a 32x32 LED Matrix. Although the amount of information displayed is limited, it provides the same amount of information as other small mp3 players or radios, if not more.
+
+![Schematic](https://github.com/Landreej/Landreville_ECE_387_Final/blob/master/Schematic.PNG)
