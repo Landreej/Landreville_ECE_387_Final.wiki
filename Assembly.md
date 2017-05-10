@@ -11,25 +11,25 @@ https://learn.adafruit.com/adafruit-music-maker-shield-vs1053-mp3-wav-wave-ogg-v
 
 The Adafruit nRF8001 Bluetooth Low Energy Breakout chip is attached to the Arduino Mega using the following pins:
 ### Arduino - BLE Chip
-5V – VIN
-GND – GND
-52 – SCK
-50 – MISO
-51 – MOSI
-10 – REQ
-7 – RST
-2 – RDY
+* 5V – VIN
+* GND – GND
+* 52 – SCK
+* 50 – MISO
+* 51 – MOSI
+* 10 – REQ
+* 7 – RST
+* 2 – RDY
 
 Additionally, the Arduino Mega is connected to the Arduino Uno using the following pins:
 ### MEGA – UNO
-40 – A0
-41 – A1
-42 – A2
-43 – A3
-44 – A4
-45 – A5
-46 – 8
-47 – 9
+* 40 – A0
+* 41 – A1
+* 42 – A2
+* 43 – A3
+* 44 – A4
+* 45 – A5
+* 46 – 8
+* 47 – 9
 
 These pins allow the two Arduinos to communicate without using Serial communication, as the Uno is already using a different form of serial communication with the Adafruit Music Maker Shield. My original intent was to use less pins and a binary setup, where all pins low does nothing, pin0 high plays song 1, pins 0 and 1 high plays song 3, etc., but this caused issues with a few of the functions. Changing from binary to direct-line shortened the code immensely, and made it easier to understand. The most important part of this is knowing that Analog pins can be used as standard digital GPIO pins when addressed correctly. However, this direct-line communication limits the Arduino’s functions due to lack of pins, but it was enough for this project. 
 
