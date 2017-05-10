@@ -2,7 +2,7 @@ There are two separate Arduino files for each Arduino board. The code for the Ar
 
 The integral part of the code is the interface with the Bluetooth Low Energy chip. This chip receives signals from my phone which tell the Arduino what to do. My phone sends a packet of information via Bluetooth as 4 byte length floats each time a button is pressed. These floats give all the information of the buttons pressed, and can be used to tell the other pieces what to do. 
 
- `if((char)buffer[2] == '1' && (char)buffer[3] == '0'){'
+   `if((char)buffer[2] == '1' && (char)buffer[3] == '0'){'
 
     `Serial.println("Playing Song #1");`
 
