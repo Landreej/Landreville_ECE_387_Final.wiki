@@ -1,3 +1,5 @@
+# Table of Contents
+
 ## [Overview](https://github.com/Landreej/Landreville_ECE_387_Final/wiki)
 
 ## [Assembly](https://github.com/Landreej/Landreville_ECE_387_Final/wiki/Assembly)
